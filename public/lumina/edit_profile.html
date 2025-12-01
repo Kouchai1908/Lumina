@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Edit Profile - Lumina</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#39E079", "background-light": "#f6f8f7", "background-dark": "#122017", "surface-light": "#FFFFFF", "surface-dark": "#2A2A38", "text-light": "#333333", "text-dark": "#E0E0E0", "subtle-light": "#EAEAEA", "subtle-dark": "#3c3c4d"}, fontFamily: {display: "Plus Jakarta Sans"}, borderRadius: {DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px"}}}};</script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="flex-1 flex flex-col items-center">
+<!-- Top App Bar -->
+<header class="w-full max-w-lg sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-10">
+<div class="flex items-center p-4">
+<button class="text-text-light dark:text-text-dark flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5 transition-colors">
+  <span class="material-symbols-outlined text-2xl" onclick="window.location.href='profile_page.html'">
+    arrow_back</span>
+  </button>
+<h1 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Edit Profile</h1>
+</div>
+</header>
+<main class="w-full max-w-lg p-4 flex-1">
+<!-- Profile Header -->
+<div class="flex w-full flex-col gap-4 items-center mb-8">
+<div class="relative">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32" data-alt="User's profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDc7m4WqITlB7qV62KJhS8o-gfUw_uTqCKtYXXmE_mfDyWRN0Wyglu0-sPnESR8q-Dp4YQOfle9uNPDpoDBsb5OZizsgUfrzAaemSGcKmGMJTdJ9P6pPt1FP-O-nsPARdvfMBq3_yJwVEneCw7CBo-AFJh90r9Z4Z44WpoyrH1sDp0R-_H9K0YF2U9jfeYnr95mCKycPMRnVq_dIm7FmIgpvfAdtbnqnF37RwFG0kH38cChZ_-IRVHxtQRb2ZbtXAzYNqRHR41rVSo");'></div>
+<button class="absolute bottom-0 right-0 flex items-center justify-center size-9 bg-primary text-white rounded-full border-2 border-surface-light dark:border-surface-dark hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 dark:focus:ring-offset-surface-dark transition-all">
+<span class="material-symbols-outlined text-lg">edit</span>
+</button>
+</div>
+</div>
+<!-- Form Fields -->
+<div class="space-y-6">
+<!-- Full Name TextField -->
+<label class="flex flex-col">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal pb-2">Full Name</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-subtle-light dark:border-subtle-dark bg-surface-light dark:bg-surface-dark focus:border-primary h-14 placeholder:text-text-light/50 dark:placeholder:text-text-dark/50 p-4 text-base font-normal leading-normal transition-all" placeholder="Enter your full name" value="Amelia Worthington"/>
+</label>
+<!-- Username TextField -->
+<label class="flex flex-col">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal pb-2">Username</p>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-subtle-light dark:border-subtle-dark bg-surface-light dark:bg-surface-dark focus:border-primary h-14 placeholder:text-text-light/50 dark:placeholder:text-text-dark/50 p-4 text-base font-normal leading-normal transition-all" placeholder="Enter your unique username" value="amelia.w"/>
+</label>
+<!-- Bio TextField -->
+<label class="flex flex-col">
+<p class="text-text-light dark:text-text-dark text-base font-medium leading-normal pb-2">Bio</p>
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-2 focus:ring-primary border border-subtle-light dark:border-subtle-dark bg-surface-light dark:bg-surface-dark focus:border-primary min-h-36 placeholder:text-text-light/50 dark:placeholder:text-text-dark/50 p-4 text-base font-normal leading-normal transition-all" placeholder="Tell us a little about yourself..."></textarea>
+</label>
+</div>
+</main>
+<!-- Action Buttons -->
+<footer class="w-full max-w-lg sticky bottom-0 bg-background-light dark:bg-background-dark py-4 px-4 border-t border-subtle-light dark:border-subtle-dark">
+<div class="flex flex-col sm:flex-row gap-3">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-primary text-white text-base font-bold leading-normal w-full sm:w-auto flex-1 transition-all hover:bg-primary/90 disabled:opacity-50 disabled:cursor-not-allowed">
+<span class="truncate">Save Changes</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-subtle-light dark:bg-subtle-dark/50 text-text-light dark:text-text-dark text-base font-bold leading-normal w-full sm:w-auto flex-1 transition-all hover:bg-black/5 dark:hover:bg-white/10">
+<span class="truncate">Cancel</span>
+</button>
+</div>
+</footer>
+</div>
+</div>
+</body></html>

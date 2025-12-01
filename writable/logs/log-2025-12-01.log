@@ -1,0 +1,149 @@
+ERROR - 2025-12-01 02:27:16 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\kursusLumina\system\Database\MySQLi\Connection.php:202
+Stack trace:
+#0 C:\xampp\htdocs\kursusLumina\system\Database\MySQLi\Connection.php(202): mysqli->real_connect('localhost', 'root', '', 'lumina_db', 3306, '', 0)
+#1 C:\xampp\htdocs\kursusLumina\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\kursusLumina\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\kursusLumina\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `...', Array, false)
+#4 C:\xampp\htdocs\kursusLumina\app\Models\ModuleModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\kursusLumina\app\Controllers\ModuleController.php(52): App\Models\ModuleModel->getModulesWithLessons('2')
+#6 C:\xampp\htdocs\kursusLumina\system\CodeIgniter.php(933): App\Controllers\ModuleController->index_idn('2')
+#7 C:\xampp\htdocs\kursusLumina\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ModuleController))
+#8 C:\xampp\htdocs\kursusLumina\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\kursusLumina\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\kursusLumina\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\kursusLumina\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp\htdocs\kursusLumina\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\kursusLumina\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\kursusLumina\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\kursusLumina\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\kursusLumina\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `...', Array, false)
+#3 C:\xampp\htdocs\kursusLumina\app\Models\ModuleModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\kursusLumina\app\Controllers\ModuleController.php(52): App\Models\ModuleModel->getModulesWithLessons('2')
+#5 C:\xampp\htdocs\kursusLumina\system\CodeIgniter.php(933): App\Controllers\ModuleController->index_idn('2')
+#6 C:\xampp\htdocs\kursusLumina\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ModuleController))
+#7 C:\xampp\htdocs\kursusLumina\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\kursusLumina\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\kursusLumina\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\kursusLumina\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\kursusLumina\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2025-12-01 02:27:16 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: course_idn/modules/2]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `m`.*, `l`.`id` as `lesson_id`, `l`.`title` as `lesson_title`, `l`.`content` as `lesson_content`, `l`.`video_url`, `l`.`duration`, `l`.`order_number` as `lesson_order`
+FROM `modules` `m`
+LEFT JOIN `lessons` `l` ON `l`.`module_id` = `m`.`id`
+WHERE `m`.`course_id` = :m.course_id:
+ORDER BY `m`.`order_number`, `l`.`order_number`', [...], false)
+ 3 APPPATH\Models\ModuleModel.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\ModuleController.php(52): App\Models\ModuleModel->getModulesWithLessons('2')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ModuleController->index_idn('2')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ModuleController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\kursusLumina\\public\\index.php')
+ERROR - 2025-12-01 02:39:35 --> mysqli_sql_exception: Table 'lumina_db.user_progress' doesn't exist in C:\xampp\htdocs\kursusLumina\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\kursusLumina\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(DI...', 0)
+#1 C:\xampp\htdocs\kursusLumina\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DI...')
+#2 C:\xampp\htdocs\kursusLumina\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DI...')
+#3 C:\xampp\htdocs\kursusLumina\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DI...', Array, false)
+#4 C:\xampp\htdocs\kursusLumina\app\Models\UserProgressModel.php(22): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\kursusLumina\app\Controllers\Courses.php(28): App\Models\UserProgressModel->getModuleProgress(1, '1')
+#6 C:\xampp\htdocs\kursusLumina\system\CodeIgniter.php(933): App\Controllers\Courses->index()
+#7 C:\xampp\htdocs\kursusLumina\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Courses))
+#8 C:\xampp\htdocs\kursusLumina\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\kursusLumina\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\kursusLumina\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\kursusLumina\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp\htdocs\kursusLumina\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2025-12-01 02:39:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'lumina_db.user_progress' doesn't exist
+[Method: GET, Route: course_eng/index.php]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DISTINCT up.lesson_id) as completed_lessons
+FROM `user_progress` `up`
+JOIN `lessons` `l` ON `l`.`id` = `up`.`lesson_id`
+WHERE `up`.`user_id` = :up.user_id:
+AND `l`.`module_id` = :l.module_id:
+AND `up`.`completed` = :up.completed:', [...], false)
+ 2 APPPATH\Models\UserProgressModel.php(22): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Courses.php(28): App\Models\UserProgressModel->getModuleProgress(1, '1')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Courses->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Courses))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\kursusLumina\\public\\index.php')
+CRITICAL - 2025-12-01 02:39:35 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'lumina_db.user_progress' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DISTINCT up.lesson_id) as completed_lessons
+FROM `user_progress` `up`
+JOIN `lessons` `l` ON `l`.`id` = `up`.`lesson_id`
+WHERE `up`.`user_id` = 1
+AND `l`.`module_id` = \'1\'
+AND `up`.`completed` = 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DISTINCT up.lesson_id) as completed_lessons
+FROM `user_progress` `up`
+JOIN `lessons` `l` ON `l`.`id` = `up`.`lesson_id`
+WHERE `up`.`user_id` = 1
+AND `l`.`module_id` = \'1\'
+AND `up`.`completed` = 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DISTINCT up.lesson_id) as completed_lessons
+FROM `user_progress` `up`
+JOIN `lessons` `l` ON `l`.`id` = `up`.`lesson_id`
+WHERE `up`.`user_id` = :up.user_id:
+AND `l`.`module_id` = :l.module_id:
+AND `up`.`completed` = :up.completed:', [...], false)
+ 4 APPPATH\Models\UserProgressModel.php(22): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Courses.php(28): App\Models\UserProgressModel->getModuleProgress(1, '1')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Courses->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Courses))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\kursusLumina\\public\\index.php')
+CRITICAL - 2025-12-01 02:39:35 --> [Caused by] mysqli_sql_exception: Table 'lumina_db.user_progress' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(DISTINCT up.lesson_id) as completed_lessons
+FROM `user_progress` `up`
+JOIN `lessons` `l` ON `l`.`id` = `up`.`lesson_id`
+WHERE `up`.`user_id` = 1
+AND `l`.`module_id` = \'1\'
+AND `up`.`completed` = 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(DISTINCT up.lesson_id) as completed_lessons
+FROM `user_progress` `up`
+JOIN `lessons` `l` ON `l`.`id` = `up`.`lesson_id`
+WHERE `up`.`user_id` = 1
+AND `l`.`module_id` = \'1\'
+AND `up`.`completed` = 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(DISTINCT up.lesson_id) as completed_lessons
+FROM `user_progress` `up`
+JOIN `lessons` `l` ON `l`.`id` = `up`.`lesson_id`
+WHERE `up`.`user_id` = 1
+AND `l`.`module_id` = \'1\'
+AND `up`.`completed` = 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(DISTINCT up.lesson_id) as completed_lessons
+FROM `user_progress` `up`
+JOIN `lessons` `l` ON `l`.`id` = `up`.`lesson_id`
+WHERE `up`.`user_id` = :up.user_id:
+AND `l`.`module_id` = :l.module_id:
+AND `up`.`completed` = :up.completed:', [...], false)
+ 5 APPPATH\Models\UserProgressModel.php(22): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Courses.php(28): App\Models\UserProgressModel->getModuleProgress(1, '1')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Courses->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Courses))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\kursusLumina\\public\\index.php')

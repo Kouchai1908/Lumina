@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lumina Quiz</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#39E079", "background-light": "#f6f8f7", "background-dark": "#122017", success: "#2ECC71", error: "#E74C3C"}, fontFamily: {display: "Plus Jakarta Sans"}, borderRadius: {DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px"}}}};</script>
+<style>
+      body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-white/5">
+<button class="text-slate-800 dark:text-white flex size-12 shrink-0 items-center justify-center">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-slate-900 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Lesson 1: Basic Greetings</h1>
+<div class="flex size-12 shrink-0 items-center"></div>
+</header>
+<main class="flex-grow flex flex-col px-4">
+<!-- Progress Bar Section -->
+<section class="flex flex-col gap-2 py-4">
+<div class="flex gap-6 justify-between">
+<p class="text-slate-600 dark:text-slate-300 text-base font-medium leading-normal">Question 3 of 10</p>
+</div>
+<div class="rounded-full bg-slate-200 dark:bg-primary/20">
+<div class="h-2 rounded-full bg-primary" style="width: 30%;"></div>
+</div>
+</section>
+<!-- Headline Text / Question -->
+<h2 class="text-slate-900 dark:text-white tracking-tight text-[32px] font-bold leading-tight text-left pt-6 pb-4">How do you say 'Good morning' in Indonesian?</h2>
+<!-- Radio List / Answer Options -->
+<div class="flex flex-col gap-3">
+<label class="flex items-center gap-4 rounded-xl border border-solid border-slate-200 dark:border-primary/20 p-4 has-[:checked]:border-primary dark:has-[:checked]:border-primary has-[:checked]:bg-primary/10 dark:has-[:checked]:bg-primary/20 transition-all duration-200 cursor-pointer">
+<div class="flex grow flex-col"><p class="text-slate-800 dark:text-white text-base font-medium leading-normal">Selamat pagi</p></div>
+<input class="h-5 w-5 appearance-none rounded-full border-2 border-slate-300 dark:border-primary/40 bg-transparent checked:bg-primary checked:border-primary focus:outline-none focus:ring-0 focus:ring-offset-0 transition-all duration-200" name="quiz-options" type="radio"/>
+</label>
+<label class="flex items-center gap-4 rounded-xl border border-solid border-slate-200 dark:border-primary/20 p-4 has-[:checked]:border-primary dark:has-[:checked]:border-primary has-[:checked]:bg-primary/10 dark:has-[:checked]:bg-primary/20 transition-all duration-200 cursor-pointer">
+<div class="flex grow flex-col"><p class="text-slate-800 dark:text-white text-base font-medium leading-normal">Terima kasih</p></div>
+<input class="h-5 w-5 appearance-none rounded-full border-2 border-slate-300 dark:border-primary/40 bg-transparent checked:bg-primary checked:border-primary focus:outline-none focus:ring-0 focus:ring-offset-0 transition-all duration-200" name="quiz-options" type="radio"/>
+</label>
+<label class="flex items-center gap-4 rounded-xl border border-solid border-slate-200 dark:border-primary/20 p-4 has-[:checked]:border-primary dark:has-[:checked]:border-primary has-[:checked]:bg-primary/10 dark:has-[:checked]:bg-primary/20 transition-all duration-200 cursor-pointer">
+<div class="flex grow flex-col"><p class="text-slate-800 dark:text-white text-base font-medium leading-normal">Apa kabar</p></div>
+<input class="h-5 w-5 appearance-none rounded-full border-2 border-slate-300 dark:border-primary/40 bg-transparent checked:bg-primary checked:border-primary focus:outline-none focus:ring-0 focus:ring-offset-0 transition-all duration-200" name="quiz-options" type="radio"/>
+</label>
+<label class="flex items-center gap-4 rounded-xl border border-solid border-slate-200 dark:border-primary/20 p-4 has-[:checked]:border-primary dark:has-[:checked]:border-primary has-[:checked]:bg-primary/10 dark:has-[:checked]:bg-primary/20 transition-all duration-200 cursor-pointer">
+<div class="flex grow flex-col"><p class="text-slate-800 dark:text-white text-base font-medium leading-normal">Selamat tinggal</p></div>
+<input class="h-5 w-5 appearance-none rounded-full border-2 border-slate-300 dark:border-primary/40 bg-transparent checked:bg-primary checked:border-primary focus:outline-none focus:ring-0 focus:ring-offset-0 transition-all duration-200" name="quiz-options" type="radio"/>
+</label>
+</div>
+<div class="flex-grow"></div>
+</main>
+<!-- Action Panel / Feedback and Navigation -->
+<footer class="sticky bottom-0 p-4 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent">
+<!-- Correct Answer State -->
+<div class="flex flex-1 flex-col items-start justify-between gap-4 rounded-xl border border-success bg-success/10 p-5 @[480px]:flex-row @[480px]:items-center">
+<div class="flex flex-col gap-1">
+<p class="text-success text-base font-bold leading-tight">Correct!</p>
+<p class="text-success/80 text-base font-normal leading-normal">'Selamat pagi' means 'Good morning'.</p>
+</div>
+<button class="flex w-full @[480px]:w-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal shadow-lg shadow-primary/30 hover:bg-primary/90 transition-colors">
+<span class="truncate">Next Question</span>
+</button>
+</div>
+<!-- Incorrect Answer State (Example - hidden by default) -->
+<!--
+            <div class="flex flex-1 flex-col items-start justify-between gap-4 rounded-xl border border-error bg-error/10 p-5 @[480px]:flex-row @[480px]:items-center mt-4">
+                <div class="flex flex-col gap-1">
+                    <p class="text-error text-base font-bold leading-tight">Good try!</p>
+                    <p class="text-error/80 text-base font-normal leading-normal">The correct answer is 'Selamat pagi'.</p>
+                </div>
+                <button class="flex w-full @[480px]:w-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal shadow-lg shadow-primary/30 hover:bg-primary/90 transition-colors">
+                    <span class="truncate">Continue</span>
+                </button>
+            </div>
+            -->
+<!-- Unanswered State (Example - hidden by default) -->
+<!--
+            <div class="flex flex-1 flex-col items-start justify-between gap-4 rounded-xl p-5 @[480px]:flex-row @[480px]:items-center mt-4">
+                 <button class="flex w-full @[480px]:w-auto min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal shadow-lg shadow-primary/30 hover:bg-primary/90 transition-colors disabled:bg-slate-300 dark:disabled:bg-primary/30 disabled:cursor-not-allowed" disabled>
+                    <span class="truncate">Check Answer</span>
+                </button>
+            </div>
+            -->
+</footer>
+</div>
+</body></html>

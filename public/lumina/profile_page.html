@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lumina - User Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>tailwind.config = {darkMode: "class", theme: {extend: {colors: {primary: "#39E079", "background-light": "#f6f8f7", "background-dark": "#122017"}, fontFamily: {display: "Plus Jakarta Sans"}, borderRadius: {DEFAULT: "0.5rem", lg: "1rem", xl: "1.5rem", full: "9999px"}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="flex size-12 shrink-0 items-center">
+<span class="material-symbols-outlined text-zinc-800 dark:text-white">menu</span>
+</div>
+<h2 class="text-zinc-800 dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">My Profile</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-12 bg-transparent text-zinc-800 dark:text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<!-- Profile Header -->
+<div class="flex p-4 @container">
+<div class="flex w-full flex-col gap-4 @[520px]:flex-row @[520px]:justify-between @[520px]:items-center">
+<div class="flex gap-4 items-center">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-24 w-24 min-h-24 min-w-24 border-2 border-primary" data-alt="User profile picture of Alexandre Neto" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCet9KdR1u7Z84vNUORE7yRApB_6a5gad3DNLaFL4UlOjX2-A0WQ5auSwSEvcBbKXPjrQsV2GGIluwhC5ekaMIcmC-Ayv4rT3C9awp-WqTjEVPK6z9ddWS8_Ri2pAm0s3vW76jKqxj2B3WvG_TsdeMV2f301mR3ujTMGMVqk0BhnD-hk4GieYHWLLREVm6Uf4VRlwpmZmhGaxjo02OaN5y4f05sJseMPIz5-EZV-Rrj52TYA_VP9yRprK3cei4wpbhdvih97e9oSzQ");'></div>
+<div class="flex flex-col justify-center">
+<p class="text-zinc-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em]">Alexandre Neto</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-base font-normal leading-normal">@alexneto</p>
+</div>
+</div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary/20 hover:bg-primary/30 text-primary text-sm font-bold leading-normal tracking-[0.015em] w-full max-w-[480px] @[480px]:w-auto transition-colors" onclick="window.location.href='edit_profile.html'">
+<span class="truncate">Edit Profile</span>
+</button>
+</div>
+</div>
+<!-- Stats -->
+<div class="flex flex-wrap gap-4 p-4">
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-6 bg-white dark:bg-zinc-900/50 border border-zinc-200 dark:border-zinc-800">
+<p class="text-zinc-600 dark:text-zinc-400 text-base font-medium leading-normal">Days Streak</p>
+<p class="text-zinc-900 dark:text-white tracking-light text-2xl font-bold leading-tight">🔥 15</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-6 bg-white dark:bg-zinc-900/50 border border-zinc-200 dark:border-zinc-800">
+<p class="text-zinc-600 dark:text-zinc-400 text-base font-medium leading-normal">Total XP</p>
+<p class="text-zinc-900 dark:text-white tracking-light text-2xl font-bold leading-tight">12,500</p>
+</div>
+<div class="flex min-w-[158px] flex-1 flex-col gap-2 rounded-xl p-6 bg-white dark:bg-zinc-900/50 border border-zinc-200 dark:border-zinc-800">
+<p class="text-zinc-600 dark:text-zinc-400 text-base font-medium leading-normal">Leagues Rank</p>
+<p class="text-zinc-900 dark:text-white tracking-light text-2xl font-bold leading-tight">Gold #3</p>
+</div>
+</div>
+<!-- My Courses Section -->
+<h2 class="text-zinc-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">My Courses</h2>
+<div class="flex overflow-x-auto [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden pl-4 pr-4 pb-2">
+<div class="flex items-stretch gap-4">
+<div class="flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-zinc-900/50 shadow-sm border border-zinc-200 dark:border-zinc-800 min-w-60 w-60">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl flex flex-col" data-alt="Flag of the United Kingdom representing the English language" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuACYAz9mrJdx6rHU7PCEGEpSQCtvAPR_Xww0mCx3N1cUK028zNKzca_DIHOxFfXm1JVPiYZZ951H_tq8dt1bONmdN1vAy4LeedxuscJysiwjrbdcZjmrA-J3K-29sPp2-L6kpMCxkB0k2h1zaksX_whfmsf50w7-heV8J3FNKmBIOTdtzHISRU0fYQdZ1Sr9sqRdXxRLgoVZ4QShEBHOWj8dNy13BLQnBgRdmjv3E-hn2tHuyR39xYEkhh5UEZVFc3NvBaH3xxOy5Y");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-zinc-900 dark:text-white text-base font-medium leading-normal">English</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal">75% progress</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Continue Learning</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-zinc-900/50 shadow-sm border border-zinc-200 dark:border-zinc-800 min-w-60 w-60">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl flex flex-col" data-alt="Flag of Portugal representing the Portuguese language" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCqm9RDAQef0T3dZTFFPvwGuGmxiG_l8jwkAPtLJbcgGlQQNnlyBB4E75vW2jibsKQpcyu9b3uqc_cNJbiXT1YeIo5iXEU1BR_jtAs6zJcEBZWq_bFda55grsSTcMs8C-8NCM7GyiDmXn0FeG7eR9pgLzc3wTKio_5tEjcK9CFEZMYkY5zezDW-dUOrUUZ6W3WnW8O9VTpGqw8I-_pSYgiRQ0NDHx9S-5URAyU-kRQHWVmV9ccYrz_pTH_vSPgcJaWqts4PXBq6a6A");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-zinc-900 dark:text-white text-base font-medium leading-normal">Portuguese</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal">40% progress</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Continue Learning</span>
+</button>
+</div>
+</div>
+<div class="flex h-full flex-col gap-4 rounded-xl bg-white dark:bg-zinc-900/50 shadow-sm border border-zinc-200 dark:border-zinc-800 min-w-60 w-60">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl flex flex-col" data-alt="Flag of Indonesia representing the Indonesian language" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBA9Ipj_eO7wNhdqZpGrFB4gRyRILLhRC0QchPmjwGeD37eMJsUqLkv4AMbepnl1eup7maOkOGs4LsqkHreFfeLb1cXiLp7B4bwRQs1sbmZxgM7kuFdXznKWfoC9Rdas5WtnPCzkL2mP5Dm-uG_qxyeW9RXNR7ldcHQgbuXV_S0U4nipfs2CuuPZrW7XoiaNDL37pQRSPZrXWT15PvDe5kVTx_XotBdHZxTO0jM3QhL_AKJLZwaoliYsSUQaBxh2kl3Fvjf_fjitn0");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-4">
+<div>
+<p class="text-zinc-900 dark:text-white text-base font-medium leading-normal">Indonesian</p>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm font-normal leading-normal">15% progress</p>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Continue Learning</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Achievements Section -->
+<!-- <h2 class="text-zinc-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Achievements</h2>
+<div class="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 gap-4 p-4">
+<div class="flex flex-col items-center justify-center gap-2" title="Perfect Week: Complete a lesson every day for 7 days.">
+<div class="flex items-center justify-center bg-amber-400/20 text-amber-400 rounded-full size-16 text-3xl">🏆</div>
+<p class="text-zinc-800 dark:text-zinc-200 text-xs text-center font-medium">Perfect Week</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-2" title="Module Master: Complete an entire module.">
+<div class="flex items-center justify-center bg-teal-400/20 text-teal-400 rounded-full size-16 text-3xl">🎓</div>
+<p class="text-zinc-800 dark:text-zinc-200 text-xs text-center font-medium">Module Master</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-2" title="Polyglot: Start a lesson in 3 different languages.">
+<div class="flex items-center justify-center bg-sky-400/20 text-sky-400 rounded-full size-16 text-3xl">🌍</div>
+<p class="text-zinc-800 dark:text-zinc-200 text-xs text-center font-medium">Polyglot</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 opacity-40" title="Night Owl: Complete a lesson after 10 PM.">
+<div class="flex items-center justify-center bg-zinc-200 dark:bg-zinc-800 text-zinc-400 dark:text-zinc-600 rounded-full size-16 text-3xl">🦉</div>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs text-center font-medium">Night Owl</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 opacity-40" title="Streak Champion: Maintain a 30-day streak.">
+<div class="flex items-center justify-center bg-zinc-200 dark:bg-zinc-800 text-zinc-400 dark:text-zinc-600 rounded-full size-16 text-3xl">🔥</div>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs text-center font-medium">Streak Champ</p>
+</div>
+<div class="flex flex-col items-center justify-center gap-2 opacity-40" title="Weekend Warrior: Complete 5 lessons on a weekend.">
+<div class="flex items-center justify-center bg-zinc-200 dark:bg-zinc-800 text-zinc-400 dark:text-zinc-600 rounded-full size-16 text-3xl">⚔️</div>
+<p class="text-zinc-500 dark:text-zinc-400 text-xs text-center font-medium">Weekend Warrior</p>
+</div>
+</div> -->
+<!-- Settings & Navigation -->
+<h2 class="text-zinc-900 dark:text-white text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">Settings</h2>
+<div class="flex flex-col gap-2 p-4 pt-0 pb-8">
+<!-- <a class="flex items-center p-4 rounded-xl bg-white dark:bg-zinc-900/50 hover:bg-zinc-100 dark:hover:bg-zinc-800/80 transition-colors border border-zinc-200 dark:border-zinc-800" href="#">
+<span class="material-symbols-outlined text-primary mr-4">person</span>
+<span class="text-zinc-800 dark:text-zinc-200 font-medium flex-1">Account Settings</span>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-500">chevron_right</span>
+</a> -->
+<!-- <a class="flex items-center p-4 rounded-xl bg-white dark:bg-zinc-900/50 hover:bg-zinc-100 dark:hover:bg-zinc-800/80 transition-colors border border-zinc-200 dark:border-zinc-800" href="#">
+<span class="material-symbols-outlined text-primary mr-4">notifications</span>
+<span class="text-zinc-800 dark:text-zinc-200 font-medium flex-1">Notifications</span>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-500">chevron_right</span>
+</a>
+<a class="flex items-center p-4 rounded-xl bg-white dark:bg-zinc-900/50 hover:bg-zinc-100 dark:hover:bg-zinc-800/80 transition-colors border border-zinc-200 dark:border-zinc-800" href="#">
+<span class="material-symbols-outlined text-primary mr-4">palette</span>
+<span class="text-zinc-800 dark:text-zinc-200 font-medium flex-1">Appearance</span>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-500">chevron_right</span>
+</a>
+<a class="flex items-center p-4 rounded-xl bg-white dark:bg-zinc-900/50 hover:bg-zinc-100 dark:hover:bg-zinc-800/80 transition-colors border border-zinc-200 dark:border-zinc-800" href="#">
+<span class="material-symbols-outlined text-primary mr-4">help</span>
+<span class="text-zinc-800 dark:text-zinc-200 font-medium flex-1">Help &amp; Support</span>
+<span class="material-symbols-outlined text-zinc-400 dark:text-zinc-500">chevron_right</span>
+</a> -->
+<a class="flex items-center p-4 rounded-xl bg-white dark:bg-zinc-900/50 hover:bg-zinc-100 dark:hover:bg-zinc-800/80 transition-colors border border-zinc-200 dark:border-zinc-800" href="#">
+<span class="material-symbols-outlined text-red-500 mr-4">logout</span>
+<span class="text-red-500 font-medium flex-1">Logout</span>
+</a>
+</div>
+</div>
+</body></html>

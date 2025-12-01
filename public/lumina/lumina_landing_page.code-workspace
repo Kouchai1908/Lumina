@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../lumina_lesson_page"
+		},
+		{
+			"path": "../lumina_module_page"
+		},
+		{
+			"path": "../lumina_quiz_page"
+		},
+		{
+			"path": "../lumina_user_profile_page"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "lumina_landing_page"
+	}
+}
